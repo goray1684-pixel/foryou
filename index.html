@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little World For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+    <div id="progress"></div>
+    <div id="hearts"></div>
+
+    <!-- INTRO: tap the envelope -->
+    <div id="intro">
+        <div class="envelope" id="envelope">💌</div>
+        <p>Hey <span class="herName">you</span>, someone sent you a letter...</p>
+        <small>TAP THE ENVELOPE TO OPEN</small>
+    </div>
+
+    <!-- 1: HERO -->
+    <section class="hero" id="home">
+        <nav>
+            <div class="logo">♡ A Little World</div>
+            <a href="#letter">A message for you ↓</a>
+        </nav>
+
+        <div class="hero-content">
+            <span class="eyebrow">SOMETHING SPECIAL FOR SOMEONE SPECIAL</span>
+            <h1>
+                <em>Are you a <span>dream?</span></em>
+                <em>Because I never</em>
+                <em>want to wake up. ❤️</em>
+            </h1>
+            <p id="typed"></p>
+            <a class="main-btn" href="#dedication">Open your surprise 💌</a>
+            <div class="hero-decoration">♡</div>
+        </div>
+        <div class="scroll">SCROLL DOWN ↓</div>
+    </section>
+
+    <!-- 2: DEDICATION -->
+    <section class="section dedication" id="dedication">
+        <p class="eyebrow">A LITTLE DEDICATION</p>
+        <h2 class="reveal">For the girl who makes<br>ordinary moments feel special.</h2>
+        <p class="paragraph reveal">
+            I don't know how to explain it perfectly, but some people
+            just have a beautiful way of making the world feel a little
+            brighter. And somehow, you are one of those people.
+        </p>
+        <div class="quote reveal">
+            "Some people are like sunshine. They don't even try,
+            yet they make everything brighter."
+        </div>
+        <p class="signature">— Someone who thinks you're pretty amazing ♡</p>
+    </section>
+
+    <!-- 3: LOVE COUNTER -->
+    <section class="section counter-section">
+        <p class="eyebrow">TIME FLIES WITH YOU</p>
+        <h2 class="reveal">Time you've spent in my little world ⏳</h2>
+        <div class="counter reveal">
+            <div><b id="mins">0</b><small>MINUTES</small></div>
+            <div><b id="secs">0</b><small>SECONDS</small></div>
+            <div><b id="clicks">0</b><small>CLICKS 💗</small></div>
+        </div>
+        <p class="signature">Please stay longer, the timer is enjoying this 😄</p>
+    </section>
+
+    <!-- 4: GALLERY (replace the src with your own photos: images/1.jpg ...) -->
+    <section class="section gallery-section">
+        <p class="eyebrow">A COLLECTION OF LITTLE HAPPINESS</p>
+        <h2 class="reveal">Things that make me smile 🌷</h2>
+
+        <div class="gallery reveal">
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800" alt="Golden retriever" loading="lazy">
+                <h3>Little cuties 🐶</h3>
+                <p>Too much cuteness for one heart.</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800" alt="Flowers" loading="lazy">
+                <h3>Flowers 🌸</h3>
+                <p>Beautiful, just like your smile.</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Sunset" loading="lazy">
+                <h3>Golden sunsets 🌅</h3>
+                <p>Some views deserve to last forever.</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Landscape" loading="lazy">
+                <h3>Little adventures 🌿</h3>
+                <p>Imagine all the places to explore.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4B: OUR LIST (done / not yet). Put your real photos in the images folder: 1.jpg to 12.jpg -->
+    <section class="section bucket-section">
+        <p class="eyebrow">OUR LITTLE LIST</p>
+        <h2 class="reveal">Things I dream of doing with you ✨</h2>
+        <p class="paragraph reveal">Tap the ones you'd love to do too. Then send me your list 💌</p>
+
+        <div class="bucket reveal" id="bucket"></div>
+
+        <p class="signature" id="bucketText">Tap the ones you'd love to do with me 👆</p>
+        <a id="sendList" class="main-btn hidden" target="_blank" rel="noopener">Send my list 💌</a>
+    </section>
+
+    <!-- 5: PICKUP LINES -->
+    <section class="section pickup-section">
+        <p class="eyebrow">WARNING: VERY CHEESY</p>
+        <h2 class="reveal">Pickup lines, just for you 😏</h2>
+        <div class="line-card reveal"><span id="lineText">Press the button below...</span></div>
+        <button class="main-btn" id="nextLine">Give me one! 😘</button>
+    </section>
+
+    <!-- 6: POEM -->
+    <section class="section poem-section">
+        <p class="eyebrow">A FEW WORDS FROM MY HEART</p>
+        <h2 class="reveal">A little poem for you 💗</h2>
+
+        <div class="poem reveal">
+            <span>♡</span>
+            <p class="pl">If I could paint the morning sky,<br>I'd paint your smile as colours fly.</p>
+            <p class="pl">If stars could tell a story true,<br>They'd tell the world I'm glad I knew you.</p>
+            <p class="pl">No perfect words, no fancy art,<br>Can explain the kindness in your heart.</p>
+            <p class="pl">So here's a little wish from me,<br>May you always smile as beautifully. 🌷</p>
+            <span>♡</span>
+        </div>
+    </section>
+
+    <!-- 7: FIVE REASONS -->
+    <section class="section reasons-section">
+        <p class="eyebrow">A FEW LITTLE THINGS</p>
+        <h2 class="reveal">5 reasons you're special ✨</h2>
+
+        <div class="reasons reveal">
+            <div class="reason">01 <span>Your beautiful smile 😊</span></div>
+            <div class="reason">02 <span>The way you make people happy 💕</span></div>
+            <div class="reason">03 <span>Your unique personality 🌷</span></div>
+            <div class="reason">04 <span>Your little adorable moments 🥹</span></div>
+            <div class="reason">05 <span>Simply being YOU ❤️</span></div>
+        </div>
+    </section>
+
+    <!-- 8: SURPRISE GIFTS -->
+    <section class="section gifts-section">
+        <p class="eyebrow">TAP A GIFT</p>
+        <h2 class="reveal">3 little surprises 🎁</h2>
+        <div class="gifts reveal">
+            <div class="gift"><span class="box">🎁</span><span class="msg">🤗 One free hug, any time you want.</span></div>
+            <div class="gift"><span class="box">🎁</span><span class="msg">🥟 One momo date. My treat!</span></div>
+            <div class="gift"><span class="box">🎁</span><span class="msg">🌙 One long walk and one long talk.</span></div>
+        </div>
+    </section>
+
+    <!-- 9: LETTER -->
+    <section class="section letter-section" id="letter">
+        <p class="eyebrow">PLEASE READ THIS PART</p>
+        <h2 class="reveal">A small letter for you 💌</h2>
+
+        <div class="letter reveal">
+            <p>Hey <span class="herName">beautiful</span>,</p>
+            <p>I wanted to do something different instead of sending another ordinary message.</p>
+            <p>
+                So I made this little website. It might not be the biggest
+                thing in the world, but every little part of it was made
+                with a smile.
+            </p>
+            <p>
+                I don't promise to be perfect, but I would love to create
+                beautiful memories, share laughs, enjoy little adventures
+                and make ordinary days feel special together.
+            </p>
+            <p>And now... there's just one thing left to ask.</p>
+            <p class="letter-end">With a little courage and lots of smiles ♡</p>
+        </div>
+    </section>
+
+    <!-- 10: PROPOSAL -->
+    <section class="proposal" id="proposal">
+        <div class="proposal-heart">💗</div>
+        <p class="eyebrow">THE QUESTION I'VE BEEN SAVING</p>
+        <h2>So, after all these little words...</h2>
+        <h1>Will you be<br><span>my partner?</span> 🥹❤️</h1>
+        <p>I'd love to make beautiful memories with you. No pressure, just a little hope from my heart.</p>
+
+        <div id="cryFace">🥰</div>
+
+        <div class="proposal-buttons">
+            <button id="yesBtn">YESSS! 💖</button>
+            <button id="noBtn">NO 🙈</button>
+        </div>
+
+        <p id="funnyText">Careful! The YES button is looking extra cute 😂</p>
+
+        <div id="result" class="result hidden">
+            <div class="celebration">🎉💗🥹🌹</div>
+            <h2>YOU JUST MADE MY DAY!</h2>
+            <p>
+                I can't stop smiling right now. Here's to beautiful
+                memories, endless laughter and something special. ❤️
+            </p>
+            <h3>One beautiful beginning. ♡</h3>
+            <p>Plot twist: the NO button was never connected to anything 😂</p>
+            <a id="waLink" class="main-btn hidden" target="_blank" rel="noopener">Tell me on WhatsApp 💬</a>
+        </div>
+    </section>
+
+    <footer>
+        Made with courage, care and a little bit of craziness ❤️
+        <p>© A little world dedicated to you.</p>
+        <a href="#home">Back to the beginning ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
